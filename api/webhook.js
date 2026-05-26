@@ -349,10 +349,10 @@ export default async function handler(req, res) {
     // ========================================
     // 情况2：验证请求来源（安全检查）
     // ========================================
-    if (body.header && body.header.token !== CONFIG.VERIFICATION_TOKEN) {
-      console.log('Token 验证失败');
-      return res.status(403).json({ error: 'Invalid token' });
-    }
+    //if (body.header && body.header.token !== CONFIG.VERIFICATION_TOKEN) {
+      //console.log('Token 验证失败');
+      //return res.status(403).json({ error: 'Invalid token' });
+   // }
     
     // ========================================
     // 情况3：接收到消息事件
