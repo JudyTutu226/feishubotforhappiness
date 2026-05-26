@@ -363,6 +363,9 @@ export default async function handler(req, res) {
       const event = body.event;
       const message = event.message;
       const messageId = message.message_id;
+      const body = req.body;
+      console.log('收到飞书请求，完整数据:', JSON.stringify(body, null, 2));
+      console.log('VERIFICATION_TOKEN:', CONFIG.VERIFICATION_TOKEN);
       const chatId = message.chat_id;  // 群聊 ID（如果是群聊）
       const chatType = message.chat_type;  // 聊天类型：p2p（私聊）或 group（群聊）
       
