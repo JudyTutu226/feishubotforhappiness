@@ -1,0 +1,19 @@
+{
+  "name": "feishu-deepseek-bot",
+  "version": "1.0.0",
+  "description": "飞书智能助手 - 接入 DeepSeek AI",
+  "type": "module",
+  "main": "api/webhook.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "feishu",
+    "bot",
+    "deepseek",
+    "ai"
+  ],
+  "author": "Judy",
+  "license": "MIT"
+}
